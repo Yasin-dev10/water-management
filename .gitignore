@@ -1,0 +1,66 @@
+# ─── Dependencies ────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Environment Variables ───────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ─── Next.js ─────────────────────────────
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# ─── Build Outputs ───────────────────────
+backend/dist/
+backend/build/
+
+# ─── Logs ────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Runtime ─────────────────────────────
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ─── OS ──────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Editor ──────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── Docker ──────────────────────────────
+docker-compose.override.yml
+
+# ─── Prisma ──────────────────────────────
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# ─── Uploads ─────────────────────────────
+backend/uploads/
+
+# ─── Testing ─────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Misc ────────────────────────────────
+*.tsbuildinfo
+.turbo/
